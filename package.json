@@ -1,0 +1,9 @@
+{
+  "name": "keurig-coffee-makers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "firebase": "^12.19.0" },
+  "devDependencies": { "sass": "^1.105.1", "vite": "^8.3.0" }
+}

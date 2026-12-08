@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Keurig Coffee Makers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-main">
+        <div class="brand-lockup" aria-label="Keurig">
+          <span class="brand">KEURIG<sup>®</sup></span>
+          <span class="brand-divider"></span>
+          <span class="alta-brand">KEURIG<br /><strong>alta.</strong></span>
+        </div>
+
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input type="search" placeholder="Search" aria-label="Search" />
+        </label>
+
+        <div class="shipping-link">FREE SHIPPING $35+</div>
+
+        <div class="header-tool support-link">
+          <ion-icon name="help-outline" aria-hidden="true"></ion-icon>
+          <span>Support</span>
+        </div>
+
+        <a class="header-tool account-link" href="#login" aria-label="Account">
+          <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+          <span id="accountLabel">Account</span>
+        </a>
+
+        <button
+          class="header-tool cart-link"
+          id="cartButton"
+          aria-label="Shopping cart"
+        >
+          <ion-icon name="cart-outline" aria-hidden="true"></ion-icon>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button
+          class="menu-button"
+          id="menuButton"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <span>Coffee Makers</span>
+        <span>K-Cup® Pods</span>
+        <span>Ground Coffee</span>
+        <span>Creamers</span>
+        <span>Accessories</span>
+        <span class="deals-link">◷ Deals</span>
+        <span>Recipes &amp; More</span>
+        <span>◆ OUTLET</span>
+        <span>Sustainability</span>
+        <span>Perks</span>
+      </nav>
+    </header>
+
+    <section class="promo-strip" aria-label="Current offers">
+      <div>
+        <strong>LIMITED TIME</strong>
+        <span>K-Supreme® Gen 2 only $29.99 in a Keurig® Starter Kit</span>
+        <small>Ends 12/8. <u>See Details</u></small>
+      </div>
+      <div>
+        <strong>$10.49 per box on 1st Auto-Delivery Order</strong>
+        <span>Use code: JOYBREW</span>
+        <small>Ends 12/16. <u>See Details</u></small>
+      </div>
+      <div>
+        <strong>Up to 50% off Coffee Makers + Accessories</strong>
+        <span>Use code: CYBERBREWZ</span>
+        <small>Ends 12/8. <u>See Details</u></small>
+      </div>
+      <div>
+        <strong>$12.99 per box of 20-24ct K-Cup® pods</strong>
+        <span>Use code: BREWKCU</span>
+        <small>Ends 12/16. <u>See Details</u></small>
+      </div>
+    </section>
+
+    <main id="app"></main>
+
+    <footer class="site-footer">
+      <div class="footer-contact">
+        <span>⌖ &nbsp; Find a Store</span>
+        <span>Customer Support: 866-901-BREW (2739)</span>
+        <span class="footer-social">Follow Us &nbsp; 𝕏 &nbsp; f &nbsp; ◎</span>
+      </div>
+
+      <div class="footer-main">
+        <div>
+          <h3>Shop</h3>
+          <span>Coffee Makers</span>
+          <span>Beverages</span>
+          <span>Iced</span>
+          <h3>Orders</h3>
+          <span>Track Your Order</span>
+          <span>Returns</span>
+          <span>Auto Delivery Orders</span>
+        </div>
+        <div>
+          <h3>Helpful Info</h3>
+          <span>Register Your Appliance</span>
+          <span>Support</span>
+          <span>Product Recall</span>
+          <span>Business Solution</span>
+          <span>Site Map</span>
+          <span>Contact Us</span>
+        </div>
+        <div>
+          <h3>About Us</h3>
+          <span>About Us</span>
+          <span>News</span>
+          <span>Careers</span>
+          <span>Sustainability</span>
+          <span>Accepted Payment</span>
+          <h3>Also of Interest</h3>
+          <span>Shop Espresso K-Cup Pods</span>
+          <span>Shop Single Serve Coffee Makers</span>
+        </div>
+        <div>
+          <h3>Join Our Mailing List</h3>
+          <p>
+            Stay up-to-date with the latest news and new arrivals direct to your
+            inbox.
+          </p>
+          <span>Your email　　Sign Up</span>
+          <h3>Select Country</h3>
+          <span>🇺🇸　United States　⌄</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Keurig Green Mountain, Inc. — All Rights Reserved</span>
+        <span>Terms of Use　•　Privacy Policy　•　Modern Slavery Act</span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
